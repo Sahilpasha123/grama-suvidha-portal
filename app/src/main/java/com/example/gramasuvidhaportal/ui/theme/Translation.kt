@@ -11,7 +11,6 @@ enum class AppLanguage {
 
 data class TranslatableStrings(
     val appTitle: String,
-    val digitalProgress: String,
     val chooseLanguage: String,
     val selectLanguagePrompt: String,
     val continueBtn: String,
@@ -37,6 +36,7 @@ data class TranslatableStrings(
     val communityHall: String,
     val pondRejuvenation: String,
     val projects: String,
+    val all: String,
     val feedback: String,
     val profile: String,
     val adminDashboard: String,
@@ -55,6 +55,7 @@ data class TranslatableStrings(
     val forgotPassword: String,
     val alreadyHaveAccount: String,
     val welcomeMsg: String,
+    val digitalProgress: String,
     val projectDetails: String,
     val status: String,
     val progress: String,
@@ -92,7 +93,6 @@ data class TranslatableStrings(
 
 val EnglishStrings = TranslatableStrings(
     appTitle = "Grama-Suvidha Portal",
-    digitalProgress = "Digital Progress for Every Village",
     chooseLanguage = "Choose Language",
     selectLanguagePrompt = "Please select your language",
     continueBtn = "Continue",
@@ -118,6 +118,7 @@ val EnglishStrings = TranslatableStrings(
     communityHall = "Community Hall",
     pondRejuvenation = "Pond Rejuvenation",
     projects = "Projects",
+    all = "All",
     feedback = "Feedback",
     profile = "Profile",
     adminDashboard = "Admin Dashboard",
@@ -136,6 +137,7 @@ val EnglishStrings = TranslatableStrings(
     forgotPassword = "Forgot Password?",
     alreadyHaveAccount = "Already have an account?",
     welcomeMsg = "Welcome to\nGrama-Suvidha Portal",
+    digitalProgress = "Digital Progress for Every Village",
     projectDetails = "Project Details",
     status = "Status",
     progress = "Progress",
@@ -173,7 +175,6 @@ val EnglishStrings = TranslatableStrings(
 
 val KannadaStrings = TranslatableStrings(
     appTitle = "ಗ್ರಾಮ-ಸುವಿಧಾ ಪೋರ್ಟಲ್",
-    digitalProgress = "ಪ್ರತಿ ಗ್ರಾಮಕ್ಕೂ ಡಿಜಿಟಲ್ ಪ್ರಗತಿ",
     chooseLanguage = "ಭಾಷೆಯನ್ನು ಆರಿಸಿ",
     selectLanguagePrompt = "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
     continueBtn = "ಮುಂದುವರಿಸಿ",
@@ -199,6 +200,7 @@ val KannadaStrings = TranslatableStrings(
     communityHall = "ಸಮುದಾಯ ಭವನ",
     pondRejuvenation = "ಕೆರೆ ಪುನಶ್ಚೇತನ",
     projects = "ಯೋಜನೆಗಳು",
+    all = "ಎಲ್ಲಾ",
     feedback = "ಪ್ರತಿಕ್ರಿಯೆ",
     profile = "ಪ್ರೊಫೈಲ್",
     adminDashboard = "ನಿರ್ವಾಹಕ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
@@ -217,6 +219,7 @@ val KannadaStrings = TranslatableStrings(
     forgotPassword = "ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರುವಿರಾ?",
     alreadyHaveAccount = "ಈಗಾಗಲೇ ಖಾತೆ ಇದೆಯೇ?",
     welcomeMsg = "ಗ್ರಾಮ-ಸುವಿಧಾ ಪೋರ್ಟಲ್‌ಗೆ ಸ್ವಾಗತ",
+    digitalProgress = "ಪ್ರತಿ ಗ್ರಾಮಕ್ಕೂ ಡಿಜಿಟಲ್ ಪ್ರಗತಿ",
     projectDetails = "ಯೋಜನೆಯ ವಿವರಗಳು",
     status = "ಸ್ಥಿತಿ",
     progress = "ಪ್ರಗತಿ",
