@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "215549051209",
+    "project_id": "grama-suvidha-portal-3648c",
+    "storage_bucket": "grama-suvidha-portal-3648c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215549051209:android:d7306bbd5eecaabf469a98",
+        "android_client_info": {
+          "package_name": "com.example.gramasuvidhaportal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGCLJPWverdyoU53DbbEjpG8rJEYwvIlY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
